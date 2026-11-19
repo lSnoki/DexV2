@@ -1,0 +1,95 @@
+body {
+    font-family: Georgia, serif;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 1rem;
+    color: #2b2b2b;
+    background: #faf8f3;
+}
+
+header.dex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 3px double #7a5c3e;
+    padding: 1rem 0;
+}
+
+header.dex a.logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #7a5c3e;
+    text-decoration: none;
+    letter-spacing: 2px;
+}
+
+header.dex nav a {
+    margin-left: 1rem;
+    color: #7a5c3e;
+}
+
+footer.dex {
+    border-top: 1px solid #ccc;
+    margin-top: 3rem;
+    padding: 1rem 0;
+    font-size: .85rem;
+    color: #777;
+    text-align: center;
+}
+
+.carte {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-left: 5px solid #7a5c3e;
+    padding: .8rem 1rem;
+    margin: .8rem 0;
+}
+
+.erreurs {
+    background: #fbe9e7;
+    border: 1px solid #c0392b;
+    color: #8e2a1f;
+    padding: .5rem 1rem;
+    margin: .8rem 0;
+}
+
+.succes {
+    background: #e8f5e9;
+    border: 1px solid #2e7d32;
+    color: #1b5e20;
+    padding: .5rem 1rem;
+    margin: .8rem 0;
+}
+
+.meilleur {
+    background: #fff3c4;
+    border: 2px solid #d4a017;
+}
+
+label {
+    display: block;
+    margin: .5rem 0 .2rem;
+}
+
+input,
+select,
+textarea,
+button {
+    font: inherit;
+    padding: .3rem;
+}
+
+textarea {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+button {
+    cursor: pointer;
+    margin-right: .4rem;
+}
+
+.discret {
+    color: #777;
+    font-size: .9rem;
+}
